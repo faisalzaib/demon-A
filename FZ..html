@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Document</title>
+</head>
+
+<body>
+   <h1>ahmed khan</h1>
+   <p>I am a boy</p>
+   <button>Click me</button>
+</body>
+
+<script>
+   // rules for variable name
+   //1. it will not start with numbers
+   //2. there will be no space between variable names
+   //3. there will be no special character except underscore
+   //4. variable name should not be name of javascript keyword.
+   //5. it is best practice to follow camelcase in the variable name
+
+   let studentName = "Bilal Raza" // string
+   let age = 28 //number
+   let isMarried = true //boolean
+   let isBla = undefined // undefined
+   let familyInfo = {} // object
+   let brothers = [] // object
+   let personalInfo = null //null     
+
+
+   //number + string
+   let a = 10
+   let b = 20
+   console.log("1=>", a + b)
+
+   //let x = "10"    
+   //let y = "20"
+   //console.log("2=>", x + y)  
+   //possible results 10 , error , 10+20 , 30, 1020 , 
+
+
+   let x = '10'
+   let y = '20'
+   console.log("3=>", x + y)
+
+
+   let startName = 'Bilal'
+   let endName = 'Raza'
+   let fullName = startName + " " + endName
+   console.log("4=>", fullName)
+
+
+   let d = '10'
+   let c = 10
+   console.log("5=>", c * d)
+
+
+
+   let result = (10 - 10) * 2 - 3 + 5
+   console.log("6=>", result)
+
+
+   // Exercise 1:
+   // There are 50 students in a class.
+   // 40 students passed the exam.
+   // 5 students got A+ grade.
+
+   // Calculate the percentage of:
+   // - Passed students
+   // - Failed students
+   // - A+ grade students
+
+   let total = 50
+   let passed = 40
+   let aPlusGrade = 5
+
+   let percentageOfPassed = passed / total * 100
+   console.log("percentageOfPassed=>", percentageOfPassed)
+
+   let percentageOfFailed = (total - passed) / total * 100
+   console.log("percentageOfFailed=>", percentageOfFailed)
+
+   let percentageOfAPlus = aPlusGrade / total * 100
+   console.log("percentageOfAPlus=>", percentageOfAPlus)
+
+   // Exercise 2:
+   // A company has 200 employees.
+   // 150 employees are present today.
+   // 20 employees are on leave.
+
+   // Calculate the percentage of:
+   // - Present employees
+   // - Employees on leave
+   // - Absent employees
+
+   let presentPercent = 150 / 200 * 100
+   let leavePercent = 20 / 200 * 100
+   let absentPercent = (200 - 150 - 20) / 200 * 100
+
+   console.log(presentPercent, leavePercent, absentPercent)
+
+
+   // Exercise 3:
+   // A shop received 500 orders this month.
+   // 420 orders were delivered successfully.
+   // 30 orders were returned.
+
+   // Calculate the percentage of:
+   // - Successfully delivered orders
+   // - Returned orders
+   // - Remaining orders
+
+   let totalOrders = 500
+   let successOrders = 420
+   let returnedOrders = 30
+   let remainingOrders = totalOrders - successOrders - returnedOrders
+   console.log("percentageOfSuccessOrders=>", successOrders / totalOrders * 100)
+
+   //EXERCISE 4;
+   let number = 10
+
+   //if javascript key word
+   //() round bracket ke andar condition aegi
+   //{} curly brackets mein result aega , means jo hamen kaam krna he
+   // else , agar if mein condition match na huwi to
+   // {} mein jo hamen kaam krwana he wo else mein krwaenge.
+   // condition match means result true ae , agr true he to condition match he warna nahn
+   // javascript mein ham == (2 time) equal to use krte hen for matching 
+   // agr type bhe match krni ho to ===(3 times) aega
+
+
+   // agr barish hogi to Pakore khaenge warna daal khaenge
+
+   let isRaining = false
+   if (isRaining) {
+      console.log("Pakore khaenge")
+   } else {
+      console.log("Daal khaenge")
+   }
+
+
+   let breakTime = 11
+   let currentTime = 10.75
+
+   if (breakTime < currentTime) {
+      console.log("Wow Break hogye he, Khao Piyo, Maze kro")
+   } else {
+      console.log("Insaan banke Parhai karo")
+   }
+
+   // = , assignment operaters
+   // let x = 10
+
+   //Comparision Operaters
+   // == , equals to
+
+   let totalStudent = 70
+   let present = 60
+
+   if (totalStudent === present) { console.log('Full Class Present') }
+   else { console.log('Not full class present') }
+
+   // === , strict equals to
+
+   let e = true
+   let f = 'true'
+
+   if (e === f) { console.log('e and f Matched') }
+   else { console.log('e and f not matched') }
+
+   // != , not equals to
+
+   let g = 100
+   let h = 200 - a
+
+   if (g != h) { console.log('g is not equals to h') }
+   else { console.log("g is equals to h") }
+
+   // !== , strict not equals to
+
+   let i = '100'
+   let j = 200 - i
+
+   console.log("i=>", i, "j=>", j)
+
+   if (i !== j) { console.log('i is not equals to j') }
+   else { console.log("i is equals to j") }
+
+   // > , greater
+   let teamAGoals = 3
+   let teamBGoals = 3
+
+   if (teamAGoals > teamBGoals) {
+      console.log("Team A Wins")
+   } else if (teamAGoals == teamBGoals) {
+      console.log("Match is Drawn")
+   } else { console.log("Team B Wins") }
+
+
+   // >= , greater then or equals to
+
+   let k = 0
+   let l = 0 * 10
+
+   if (k >= l) { console.log("k is greater then or equals to l") }
+   else { console.log("k is not greater then or equals to l") }
+
+   // < , less then
+   // <= , less then or equals to
+
+
+
+
+
+</script>
+
+</html
